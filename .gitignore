@@ -1,0 +1,78 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ─── Virtual Environments ─────────────────────────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ─── Jupyter Notebooks ────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints
+
+# ─── PyTorch / Model Artifacts ────────────────────────────────────────────────
+*.pth
+*.pt
+*.ckpt
+*.bin
+checkpoints/
+runs/
+outputs/
+
+# ─── Dataset & Large Files ────────────────────────────────────────────────────
+*.csv
+!FINAL.csv
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# ─── Logs & Experiment Tracking ───────────────────────────────────────────────
+logs/
+*.log
+wandb/
+mlruns/
+tensorboard/
+lightning_logs/
+
+# ─── OS & Editor ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ─── Secrets & Credentials ────────────────────────────────────────────────────
+.env
+*.key
+secrets.yaml
+config_private.yaml
