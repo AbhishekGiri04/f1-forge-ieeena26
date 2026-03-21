@@ -57,6 +57,44 @@ This pipeline addresses the core challenges with a combination of proven deep le
 
 ---
 
+## Project Structure
+
+```
+f1-forge-ieeena26/
+├── assets/
+│   ├── alrIEEEna26.png              # Project banner
+│   ├── Pipeline.png                 # ML pipeline diagram
+│   └── WorkFlow.png                 # Training & inference workflow
+├── alrieeena26-ml-challenge.ipynb   # Main training & inference notebook
+├── FINAL.csv                        # Final submission predictions
+├── LICENSE                          # MIT License
+├── .gitignore                       # Git ignore patterns
+└── README.md                        # Project documentation
+```
+
+---
+
+## Screenshots
+
+<table>
+<tr>
+<td>
+  <img src="assets/Pipeline.png" width="100%"/>
+  <br/>
+  <b>ML Pipeline — end-to-end flow from raw data to submission CSV</b>
+</td>
+</tr>
+<tr>
+<td>
+  <img src="assets/WorkFlow.png" width="100%"/>
+  <br/>
+  <b>Training & Inference Workflow — training loop, checkpointing, and TTA inference</b>
+</td>
+</tr>
+</table>
+
+---
+
 ## Pipeline
 
 <div align="center">
@@ -164,23 +202,6 @@ Three augmentation views averaged at inference:
 
 > **Best Model:** Epoch 9 — Macro F1: **0.6440**
 > Early stopping triggered at Epoch 14
-
----
-
-## Project Structure
-
-```
-f1-forge-ieeena26/
-├── assets/
-│   ├── alrIEEEna26.png              # Project banner
-│   ├── Pipeline.png                 # ML pipeline diagram
-│   └── WorkFlow.png                 # Training & inference workflow
-├── alrieeena26-ml-challenge.ipynb   # Main training & inference notebook
-├── FINAL.csv                        # Final submission predictions
-├── LICENSE                          # MIT License
-├── .gitignore                       # Git ignore patterns
-└── README.md                        # Project documentation
-```
 
 ---
 
