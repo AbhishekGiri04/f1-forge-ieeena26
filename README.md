@@ -64,7 +64,10 @@ f1-forge-ieeena26/
 ├── assets/
 │   ├── alrIEEEna26.png              # Project banner
 │   ├── Pipeline.png                 # ML pipeline diagram
-│   └── WorkFlow.png                 # Training & inference workflow
+│   ├── WorkFlow.png                 # Training & inference workflow
+│   ├── ClassDistribution.png        # EDA — class distribution plot
+│   ├── Training.png                 # Training history (loss & F1 curves)
+│   └── ConfusionMatrix.png          # Confusion matrix (top 10 classes)
 ├── alrieeena26-ml-challenge.ipynb   # Main training & inference notebook
 ├── FINAL.csv                        # Final submission predictions
 ├── LICENSE                          # MIT License
@@ -78,17 +81,22 @@ f1-forge-ieeena26/
 
 <table>
 <tr>
-<td>
-  <img src="assets/Pipeline.png" width="100%"/>
+<td width="50%">
+  <img src="assets/ClassDistribution.png" width="100%"/>
   <br/>
-  <b>ML Pipeline — end-to-end flow from raw data to submission CSV</b>
+  <b>Class Distribution — EDA showing per-class sample counts across 397 classes</b>
+</td>
+<td width="50%">
+  <img src="assets/Training.png" width="100%"/>
+  <br/>
+  <b>Training History — loss curves and Macro/Weighted F1 across epochs</b>
 </td>
 </tr>
 <tr>
-<td>
-  <img src="assets/WorkFlow.png" width="100%"/>
+<td colspan="2">
+  <img src="assets/ConfusionMatrix.png" width="100%"/>
   <br/>
-  <b>Training & Inference Workflow — training loop, checkpointing, and TTA inference</b>
+  <b>Confusion Matrix — prediction accuracy across the top 10 most frequent classes</b>
 </td>
 </tr>
 </table>
